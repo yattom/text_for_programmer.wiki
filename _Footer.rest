@@ -1,0 +1,4 @@
+Copyright©2016 Tsutomu Yasui (やっとむ) |CC-BY-SA| <http://creativecommons.org/licenses/by-sa/4.0/>
+
+.. |CC-BY-SA| image:: https://licensebuttons.net/l/by-sa/4.0/88x31.png
+
